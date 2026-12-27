@@ -1,6 +1,6 @@
 # Sistema de Biblioteca — Livros e Empréstimos
 
-Projeto escrito em **linguagem C** (exercício/projeto da disciplina de Programação).
+Projeto escrito em **linguagem C**.
 
 ## O que o programa faz
 Sistema completo de biblioteca: cadastra livros (código, título, autor, ano), lista,
